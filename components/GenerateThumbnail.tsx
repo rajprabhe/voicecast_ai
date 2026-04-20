@@ -296,7 +296,7 @@ const GenerateThumbnail = ({
   return (
     <>
       <div className="generate_thumbnail">
-        <Button
+        {/* <Button
           type="button"
           variant="plain"
           onClick={() => setIsAiThumbnail(true)}
@@ -305,7 +305,7 @@ const GenerateThumbnail = ({
           })}
         >
           Use AI to generate thumbnail
-        </Button>
+        </Button> */}
         <Button
           type="button"
           variant="plain"
